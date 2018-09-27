@@ -18,7 +18,7 @@ Understanding the data source is the first step in solving the problem. In the i
 5. **Assumptions**
 [...insert Assumptions **here**].
 
-6. Constraints and Risks
+6. **Constraints and Risks**
 
 One of the constraints we might encounter is that when the system is down, we need to figure a way out to still be as efficient.
 
