@@ -1,5 +1,6 @@
 **Requirements Gathering**
 **Stakeholders**
+
 The key stakeholders of company X are the executive management, managers, supervisors, sales consultants, users, and I.T. staff. All of these people will be interacting with the platform that company X seeks to provide in place of the manual process of data entry, review and validation. As this is an internal operational tool, company X has no intention of including the end user as a stakeholder at this point.
 
 Each of the stakeholders has some sort of interaction with the platform, but the executive carries omnipotent powers over the platform (meaning they can access certain options that most of the stakeholders cannot access). 
