@@ -19,6 +19,10 @@ The main business goal that company X seeks to accomplish with the project, is d
 
 Understanding the data source is the first step in solving the problem. In the initial phase, we’ll assess what’s included in the dataset, and what isn’t. Understanding how the sales team does the billing, and designing a system. The first twelve months will be dedicated to building the various interfaces. It is our intention to have the email feature working, while the rest of the system is being developed. Essentially, we’ll develop three different interfaces: (1) A CFO interface, (2) Sales-person interface, and (3) Manager interface. We won’t cover the end user interface, since the app is specifically aimed at improving the company’s internal operations.
 
+**Assumptions Under Requirements**
+
+Customer data is already digital, and just needs to be integrated into this system.
+Current Systems in place can be easily integrated with new prototype system.
 
 **Constraints and Risks**
 
