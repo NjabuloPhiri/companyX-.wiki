@@ -1,0 +1,4 @@
+
+
+
+![](https://raw.githubusercontent.com/NjabuloPhiri/companyX-/bf84bb6ff0e22198c9ca5d070f7bcb9e27ea98e0/resources/billingsystem.gif)
