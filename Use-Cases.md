@@ -1,58 +1,25 @@
-## CFO Use Case
-
-**Description:**
-* Describes how the CFO interacts with the system.
-* Sits in a Super-user role.
-* Has all the power that Manager and Sales Consultant has, plus some more.
-* Able to review the entire system:
-  * Create users
-  * Approve/Revoke user permissions
-
-**Actor:** 
-* CFO
-
-**Pre-Condition:**
-* User need to authenticate to the system  
-
-**Flow of Events:**
- MUST STILL BE DONE
-
-<br>
-
-## Managers Use Case
-
-**Description:**
-* Describes how the Manager interacts with the system. 
-* They are essentially sit in a supervisory role.
-* Overseeing all the invoices.
-* Ability to re-create invoices if so needed.
-* Review invoices which fall outside the norm.
-
-**Actor:** 
-* Manager/Supervisor
-
-**Pre-Condition:** 
-* User need to authenticate to the system
-
-**Flow of Events:**
-MUST STILL BE DONE
-
-<br>
-
-##Sales Consultant Use Case
-
-**Description:** 
-* Describes how the Sales Consultant interacts with the system.
-* Ability to edit invoices
-  * add/remove additional add-on packages
-* Print the invoice
-* Email the invoice to the customer
-
-**Actor:** 
-* Sales Consultant
-
-**Pre-Condition:** 
-* User need to authenticate to the system
-
-**Flow of Events:**
-MUST STILL BE DONE
+Uses Cases:
+* [Chief Financial Officer Use Case](https://github.com/NjabuloPhiri/companyX-/wiki/Use-Case---Chief-Executive-Officer)
+  * [Generate Use Case](https://github.com/NjabuloPhiri/companyX-/wiki/Use-Case---Chief-Executive-Officer#cfo-generate-invoice-use-case)
+  * [Edit Use Case](https://github.com/NjabuloPhiri/companyX-/wiki/Use-Case---Chief-Executive-Officer#cfo-edit-invoice-use-case)
+  * [Print Use Case](https://github.com/NjabuloPhiri/companyX-/wiki/Use-Case---Chief-Executive-Officer#cfo-print-invoice-use-case)
+  * [Email Use Case](https://github.com/NjabuloPhiri/companyX-/wiki/Use-Case---Chief-Executive-Officer#cfo-email-invoice-use-case)
+  * [Add new Billing Item](https://github.com/NjabuloPhiri/companyX-/wiki/Use-Case---Chief-Executive-Officer#cfo-add-new-billing-item)
+  * [Edit Billing Item](https://github.com/NjabuloPhiri/companyX-/wiki/Use-Case---Chief-Executive-Officer#cfo-edit-billing-item)
+  * [Disable Billing Item](https://github.com/NjabuloPhiri/companyX-/wiki/Use-Case---Chief-Executive-Officer#cfo-disable-billing-item)
+  * [Approval changes to Billing Item](https://github.com/NjabuloPhiri/companyX-/wiki/Use-Case---Chief-Executive-Officer#approves-item-changes)
+  
+* [Manager Use Case](https://github.com/NjabuloPhiri/companyX-/wiki/Use-Case---Manager)
+  * [Generate Use Case](https://github.com/NjabuloPhiri/companyX-/wiki/Use-Case---Manager#m-generate-invoice-use-case)
+  * [Edit Use Case](https://github.com/NjabuloPhiri/companyX-/wiki/Use-Case---Manager#m-edit-invoice-use-case)
+  * [Print Use Case](https://github.com/NjabuloPhiri/companyX-/wiki/Use-Case---Manager#m-print-invoice-use-case)
+  * [Email Use Case](https://github.com/NjabuloPhiri/companyX-/wiki/Use-Case---Manager#m-email-invoice-use-case)
+  * [Add new Billing Item](https://github.com/NjabuloPhiri/companyX-/wiki/Use-Case---Manager#m-add-new-billing-item)
+  * [Edit Billing Item](https://github.com/NjabuloPhiri/companyX-/wiki/Use-Case---Manager#m-edit-billing-item)
+  * [Disable Billing Item](https://github.com/NjabuloPhiri/companyX-/wiki/Use-Case---Manager#m-disable-billing-item)
+  
+* [Sales Consultant Use Case](https://github.com/NjabuloPhiri/companyX-/wiki/Use-Case---Sales-Consultant#sales-consultant-use-case-sc)
+  * [Generate Use Case](https://github.com/NjabuloPhiri/companyX-/wiki/Use-Case---Sales-Consultant#generate-invoice-use-case)
+  * [Edit Use Case](https://github.com/NjabuloPhiri/companyX-/wiki/Use-Case---Sales-Consultant#sc-edit-invoice-use-case)
+  * [Print Use Case](https://github.com/NjabuloPhiri/companyX-/wiki/Use-Case---Sales-Consultant#sc-print-email-use-case)
+  * [Email Use Case](https://github.com/NjabuloPhiri/companyX-/wiki/Use-Case---Sales-Consultant#sc-email-invoice-use-case)
